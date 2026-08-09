@@ -1,0 +1,122 @@
+{
+  "campaign_id": "Campaign_313",
+  "severity": "Critical",
+  "threat_score": 86.02,
+  "mapping_confidence": 0.9233,
+  "likely_objective": "Gain authenticated access, execute commands, and stage additional tools or payloads.",
+  "attack_techniques": [
+    {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+        "Initial Access",
+        "Persistence",
+        "Privilege Escalation",
+        "Defense Evasion"
+      ],
+      "confidence": 0.99,
+      "source": "both"
+    },
+    {
+      "id": "T1110",
+      "name": "Brute Force",
+      "tactics": [
+        "Credential Access"
+      ],
+      "confidence": 0.99,
+      "source": "rule"
+    },
+    {
+      "id": "T1105",
+      "name": "Ingress Tool Transfer",
+      "tactics": [
+        "Command and Control"
+      ],
+      "confidence": 0.98,
+      "source": "rule"
+    },
+    {
+      "id": "T1059.004",
+      "name": "Unix Shell",
+      "tactics": [
+        "Execution"
+      ],
+      "confidence": 0.95,
+      "source": "both"
+    },
+    {
+      "id": "T1083",
+      "name": "File and Directory Discovery",
+      "tactics": [
+        "Discovery"
+      ],
+      "confidence": 0.95,
+      "source": "llm"
+    },
+    {
+      "id": "T1059",
+      "name": "Command and Scripting Interpreter",
+      "tactics": [
+        "Execution"
+      ],
+      "confidence": 0.9,
+      "source": "rule"
+    },
+    {
+      "id": "T1070",
+      "name": "Indicator Removal",
+      "tactics": [
+        "Defense Evasion"
+      ],
+      "confidence": 0.9,
+      "source": "rule"
+    },
+    {
+      "id": "T1222",
+      "name": "File and Directory Permissions Modification",
+      "tactics": [
+        "Defense Evasion"
+      ],
+      "confidence": 0.9,
+      "source": "rule"
+    },
+    {
+      "id": "T1595",
+      "name": "Active Scanning",
+      "tactics": [
+        "Reconnaissance"
+      ],
+      "confidence": 0.75,
+      "source": "rule"
+    }
+  ],
+  "observed_attack_flow": [
+    "Reconnaissance or active service probing was observed.",
+    "The attacker attempted credential guessing.",
+    "A valid or successfully authenticated account was used.",
+    "Commands or scripts were executed on the target environment.",
+    "The attacker performed host, user, network, file, or software discovery.",
+    "A tool, script, or payload transfer was observed.",
+    "Defense-evasion or artifact-manipulation behaviour was observed."
+  ],
+  "risk_factors": [
+    "Successful authentication or valid-account use was observed.",
+    "Post-authentication command execution was observed.",
+    "Tool, script, or payload transfer was observed.",
+    "Credential-guessing activity was observed.",
+    "The campaign spans multiple ATT&CK techniques."
+  ],
+  "representative_recommendations": [
+    "Review executed commands and associated shell activity.",
+    "Inspect the affected host for unauthorized processes.",
+    "Use endpoint detection controls to monitor command execution.",
+    "Review Unix shell command history and child processes.",
+    "Monitor suspicious Bash, sh, ash, dash, or zsh execution.",
+    "Restrict unnecessary shell access.",
+    "Preserve available logs and forensic evidence.",
+    "Review deleted files, cleared histories, and cleanup commands.",
+    "Search for additional evidence-removal activity.",
+    "Reset credentials associated with the successful authentication."
+  ],
+  "note": "This is a sanitized representative intelligence record. Raw source IPs, usernames, URLs, hashes, commands, files, downloads, and timestamps have been omitted."
+}

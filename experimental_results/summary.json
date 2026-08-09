@@ -1,0 +1,163 @@
+{
+  "qualification_summary": {
+    "grouped_observations": 2509,
+    "qualified_campaigns": 1661,
+    "low_information_observations": 848,
+    "qualification_rate": 0.662,
+    "statistics_available": true
+  },
+  "grouped_observations": 2509,
+  "qualified_campaigns": 1661,
+  "low_information_observations": 848,
+  "qualification_rate": 0.662,
+  "total_campaigns": 1661,
+  "severity_distribution": {
+    "Low": 1457,
+    "Medium": 93,
+    "High": 84,
+    "Critical": 27
+  },
+  "critical_severity": 27,
+  "high_severity": 84,
+  "medium_severity": 93,
+  "low_severity": 1457,
+  "mapping_summary": {
+    "rule_only_campaigns": 1572,
+    "llm_assisted_campaigns": 89,
+    "hybrid_campaigns": 89,
+    "unmapped_campaigns": 0
+  },
+  "rule_only_campaigns": 1572,
+  "llm_assisted_campaigns": 89,
+  "unmapped_campaigns": 0,
+  "honeypot_campaign_distribution": {
+    "Cowrie": 1495,
+    "Sentrypeer": 113,
+    "Dionaea": 147
+  },
+  "technique_source_campaigns": {
+    "rule": 1578,
+    "dionaea_rule": 118,
+    "both": 87,
+    "llm": 42
+  },
+  "command_mapping": {
+    "total_commands": 2189,
+    "rule_matched_commands": 1783,
+    "unknown_commands": 406,
+    "average_rule_command_coverage": 0.8145
+  },
+  "total_commands": 2189,
+  "rule_matched_commands": 1783,
+  "unknown_commands": 406,
+  "average_rule_command_coverage": 0.8145,
+  "command_llm": {
+    "commands_received": 406,
+    "commands_processed": 406,
+    "commands_skipped": 0,
+    "accepted_predictions": 203,
+    "unresolved_predictions": 203,
+    "cache_hits": 183,
+    "total_failovers": 51,
+    "final_provider_usage": {
+      "groq": 151,
+      "mistral": 255
+    }
+  },
+  "dionaea_analysis": {
+    "campaigns": 147,
+    "deterministic_mappings": 118,
+    "ambiguous_campaigns": 29,
+    "llm_fallback_attempted": 29,
+    "llm_fallback_accepted": 0,
+    "llm_fallback_rejected": 29,
+    "llm_cache_hits": 29,
+    "llm_total_failovers": 2,
+    "final_provider_usage": {
+      "mistral": 29
+    }
+  },
+  "provider_analytics": {
+    "all_scheduler_attempts": {
+      "mistral": 284,
+      "gemini": 51,
+      "groq": 153
+    },
+    "status_by_provider": {
+      "mistral": {
+        "success": 284
+      },
+      "gemini": {
+        "success": 35,
+        "temporary_error": 5,
+        "rate_limited": 11
+      },
+      "groq": {
+        "success": 151,
+        "rate_limited": 2
+      }
+    }
+  },
+  "average_threat_score": 12.88,
+  "top_attack_techniques": [
+    [
+      "T1595",
+      1656
+    ],
+    [
+      "T1110",
+      275
+    ],
+    [
+      "T1078",
+      204
+    ],
+    [
+      "T1059",
+      166
+    ],
+    [
+      "T1059.004",
+      83
+    ],
+    [
+      "T1105",
+      76
+    ],
+    [
+      "T1082",
+      75
+    ],
+    [
+      "T1070",
+      48
+    ],
+    [
+      "T1222",
+      46
+    ],
+    [
+      "T1083",
+      40
+    ],
+    [
+      "T1190",
+      39
+    ],
+    [
+      "T1518",
+      19
+    ],
+    [
+      "T1572",
+      13
+    ],
+    [
+      "T1016",
+      13
+    ]
+  ],
+  "llm_enabled": true,
+  "elapsed_seconds": 736.29,
+  "pipeline_version": "3.0-qualified"
+}
