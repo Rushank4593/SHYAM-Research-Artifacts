@@ -4,11 +4,7 @@
 
 The final experiment was executed on all evidence-qualified campaigns with LLM-assisted semantic fallback enabled.
 
-Command:
-
-    python -m run_pipeline --enable-llm
-
-No `--max-llm-commands` limit was specified. Therefore, all command occurrences unresolved after deterministic mapping were eligible for semantic analysis.
+Command: python -m run_pipeline --enable-llm
 
 ## Qualification
 
@@ -36,11 +32,9 @@ No `--max-llm-commands` limit was specified. Therefore, all command occurrences 
 ## Hybrid Coverage
 
 Mapped command occurrences:
-
     1,783 + 203 = 1,986
 
 Overall command coverage:
-
     1,986 / 2,189 = 90.73%
 
 ## Campaign-Level Mapping
